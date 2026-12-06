@@ -3,8 +3,8 @@ module github.com/kevin-burns/linkedin-assist
 go 1.27.4
 
 require (
-	github.com/chromedp/cdproto v0.160.1
-	github.com/chromedp/chromedp v0.24.0
+	github.com/chromedp/cdproto v0.161.0
+	github.com/chromedp/chromedp v0.24.3
 	github.com/spf13/cobra v1.10.2
 )
 
